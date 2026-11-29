@@ -1,8 +1,8 @@
 {
   "name": "lumen-drift-theme",
   "displayName": "Lumen Drift",
-  "description": "A vivid VS Code theme family with dark and light variants, neon accents, and a subtle active-line glow.",
-  "version": "1.0.1",
+  "description": "A VS Code theme family with Dark, Light, and Midnight variants.",
+  "version": "1.1.0",
   "publisher": "sangyu-phellinus",
   "author": {
     "name": "桑榆",
@@ -50,6 +50,11 @@
         "label": "Lumen Drift Light",
         "uiTheme": "vs",
         "path": "./themes/Lumen Drift Light-color-theme.json"
+      },
+      {
+        "label": "Lumen Drift Midnight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Lumen Drift Midnight-color-theme.json"
       }
     ]
   }
