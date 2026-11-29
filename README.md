@@ -1,21 +1,23 @@
 # Lumen Drift
 
-A vivid, carefully balanced VS Code theme family with dark and light variants.
+A VS Code theme family with Dark, Light, and Midnight variants.
 
 Lumen Drift uses luminous syntax colors, restrained interface contrast, and a subtle active-line highlight to make code easy to scan without turning the whole editor into a wall of color.
 
-Lumen Drift 是一套同时支持深色与浅色模式的 VS Code 主题。它使用鲜明但有层次的语法配色，并让编辑器、侧边栏、面板和弹窗保持统一。
+Lumen Drift 是一套包含深色、浅色与午夜蓝三款配色的 VS Code 主题。它使用鲜明但有层次的语法配色，并让编辑器、侧边栏、面板和弹窗保持统一。
 
 ## Theme variants / 主题模式
 
 ### Lumen Drift Dark
 
-- Near-black editor background: `#161616`
-- Bright syntax accents designed for strong contrast
-- Neutral active-line highlight without a blue color cast
+- Near-black violet editor background `#12111B` with a slightly lighter header
+- Soft green strings, pale lavender-blue text, and muted mauve-gray comments
+- Subtle violet active-line highlight
 - Coordinated title bar, activity bar, side bar, panel, terminal, and widgets
 
-![Lumen Drift Dark theme preview](./dark-theme.png)
+![Lumen Drift Dark preview from version 1.0.1](./dark-theme.png)
+
+*Preview from version 1.0.1. The colors above describe the current Dark palette.*
 
 ### Lumen Drift Light
 
@@ -26,9 +28,15 @@ Lumen Drift 是一套同时支持深色与浅色模式的 VS Code 主题。它�
 
 ![Lumen Drift Light theme preview](./light-theme.png)
 
+### Lumen Drift Midnight
+
+- Deep navy editor background `#111827` with layered blue workbench surfaces
+- Violet keywords, sky-blue functions, cyan types, mint strings, and amber numbers
+- Blue keyboard focus for Quick Fix menus and the Command Palette
+
 ## Highlights / 特色
 
-- Dark and light themes in one extension
+- Three themes in one extension
 - Semantic highlighting and TextMate scope support
 - Complete workbench styling, including tabs, lists, inputs, notifications, Git decorations, diffs, terminal colors, and minimap markers
 - Clear comments and readable secondary text
@@ -37,16 +45,17 @@ Lumen Drift 是一套同时支持深色与浅色模式的 VS Code 主题。它�
 
 ## Syntax palette / 语法配色
 
-| Syntax role | Dark | Light |
-| --- | --- | --- |
-| Keywords | `#FF68A0` | `#C43E5A` |
-| Functions | `#DAB8FF` | `#7157B8` |
-| Strings | `#FFE083` | `#8A6824` |
-| Numbers | `#76DDFF` | `#2377A6` |
-| Types | `#72F2D5` | `#277A70` |
-| Properties / namespaces | `#FF96D2` | `#B74978` |
-| Operators | `#CAD9F0` | `#596984` |
-| Comments | `#ABB7C8` | `#697187` |
+| Syntax role | Dark | Light | Midnight |
+| --- | --- | --- | --- |
+| Keywords | `#CBA6F7` | `#C43E5A` | `#B89AFF` |
+| Functions | `#89B4FA` | `#7157B8` | `#77B7FF` |
+| Strings | `#A6E3A1` | `#8A6824` | `#5CE1B2` |
+| Numbers | `#F9E2AF` | `#2377A6` | `#FFC36C` |
+| Types | `#94E2D5` | `#277A70` | `#68D9EB` |
+| Properties | `#BAC2DE` | `#B74978` | `#C2CCE9` |
+| Namespaces | `#B4BEFE` | `#B74978` | `#A5B9F5` |
+| Operators | `#89D1C6` | `#596984` | `#B5C4DA` |
+| Comments | `#84889F` | `#697187` | `#93A4BE` |
 
 ## Installation / 安装
 
@@ -72,7 +81,7 @@ Then open the Command Palette and run **Extensions: Install from VSIX...**.
 
 1. Open the Command Palette with `Ctrl+Shift+P` or `Cmd+Shift+P`.
 2. Run **Preferences: Color Theme**.
-3. Choose **Lumen Drift Dark** or **Lumen Drift Light**.
+3. Choose **Lumen Drift Dark**, **Lumen Drift Light**, or **Lumen Drift Midnight**.
 
 You can also open the theme picker with `Ctrl+K Ctrl+T` on Windows/Linux or `Cmd+K Cmd+T` on macOS.
 
