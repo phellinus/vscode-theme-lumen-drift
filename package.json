@@ -1,7 +1,7 @@
 {
   "name": "lumen-drift-theme",
   "displayName": "Lumen Drift",
-  "description": "A VS Code theme family with Dark, Light, Midnight, and Slate variants.",
+  "description": "A VS Code theme family with Dark, Light, Midnight, Slate, and Mist variants.",
   "version": "1.1.0",
   "publisher": "sangyu-phellinus",
   "author": {
@@ -60,6 +60,11 @@
         "label": "Lumen Drift Slate",
         "uiTheme": "vs-dark",
         "path": "./themes/Lumen Drift Slate-color-theme.json"
+      },
+      {
+        "label": "Lumen Drift Mist",
+        "uiTheme": "vs",
+        "path": "./themes/Lumen Drift Mist-color-theme.json"
       }
     ]
   }
