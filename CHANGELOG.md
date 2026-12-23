@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- Added Lumen Drift Slate, a muted blue-gray theme with bright ice-blue, pale green, pink, and peach syntax accents.
+
 ## [1.1.0] - 2026-11-29
 
 ### Added
